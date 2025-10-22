@@ -1,0 +1,14 @@
+data/
+temp.py
+temp2.py
+models/
+1st.txt
+todo.txt
+logs/
+model/
+__pycache_/
+saves/vp_imgs/
+saves/gt_true/
+saves/gt_render/
+train/
+utils/checkpoints/
