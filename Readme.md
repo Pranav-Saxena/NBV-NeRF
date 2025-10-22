@@ -7,9 +7,9 @@
 - Main branch contains SRN-Cars dataset training code
 
 ### For Shapenet Dataset training
-- [Code](https://github.com/marmotlab/Next-Best-View-NeRF/tree/Shapenet)
+- [Code](https://github.com/Pranav-Saxena/NBV-NeRF/tree/shapenet)
 - add models
 
 ### For DTU Dataset
-- [Code](https://github.com/marmotlab/Next-Best-View-NeRF/tree/dtu)
+- [Code](https://github.com/Pranav-Saxena/NBV-NeRF/tree/dtu)
 - Download dtu_dataset in data/
