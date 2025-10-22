@@ -1,0 +1,10 @@
+logs/
+model/
+models/
+__pycache_/
+saves/vp_imgs/
+saves/gt_true/
+saves/gt_render/
+train/
+test/
+utils/checkpoints/
